@@ -348,29 +348,36 @@
  ],
  "meta": [
   {
-   "k": "failures",
-   "v": "1"
-  },
-  {
-   "k": "issue",
-   "v": "\"Search failed. Check the API key, quota and network.\""
-  },
-  {
-   "k": "next",
-   "v": "1798779220890"
-  },
-  {
    "k": "employer",
    "v": "{\"ok\":69,\"total\":83,\"attempt\":1798778321240,\"success\":1798778321240}"
   },
   {
    "k": "employerDue",
    "v": "1798778921240"
+  },
+  {
+   "k": "failures",
+   "v": "2"
+  },
+  {
+   "k": "issue",
+   "v": "\"HTTP 400 · Invalid search parameters\""
+  },
+  {
+   "k": "next",
+   "v": "1798780397697"
+  },
+  {
+   "k": "cursor",
+   "v": "1"
   }
  ],
  "requests": [
   {
    "at": 1798778320434
+  },
+  {
+   "at": 1798778597433
   }
  ]
 }
