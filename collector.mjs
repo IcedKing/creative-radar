@@ -37,24 +37,34 @@ set('employerDue',now()+10*minute)
 }finally{collecting=false}
 }
 async function google(){
-if(scanning||!env.SERPAPI_KEY||now()<(get('next')||0))return
+const key=(env.SERPAPI_KEY||'').trim()
+const retry=env.GITHUB_EVENT_NAME==='workflow_dispatch'&&get('issue')
+if(scanning||!key||(!retry&&now()<(get('next')||0)))return
 scanning=true
+let reason='Collector storage or processing error'
 try{
 db.prepare('DELETE FROM requests WHERE at<=?').run(now()-31*day)
 if(count()>=limit){set('issue','Request limit reached');return}
 const i=get('cursor')||0,{gl,place,q}=tasks[i]
 set('next',now()+minute)
-const params=new URLSearchParams({engine:'google_jobs',location:place,gl,hl:['fr','es'].includes(gl)?gl:'en',q,api_key:env.SERPAPI_KEY})
+const params=new URLSearchParams({engine:'google_jobs',location:place,gl,hl:['fr','es'].includes(gl)?gl:'en',q,api_key:key})
 const rows=[]
 for(let p=0;p<pages;p++){
 if(count()>=limit)break
 db.prepare('INSERT INTO requests VALUES(?)').run(now())
-let response=await fetch('https://serpapi.com/search.json?'+params,{signal:AbortSignal.timeout(30000)})
-if(!response.ok)throw Error()
+reason='Network connection failed'
+let response=await fetch('https://serpapi.com/search.json?'+params,{signal:AbortSignal.timeout(90000)})
+if(!response.ok){
+const labels={400:'Invalid search parameters',401:'SerpApi rejected the API key',403:'SerpApi denied account access',429:'SerpApi rate or search limit reached'}
+reason='HTTP '+response.status+' · '+(labels[response.status]||(response.status>=500?'SerpApi service error':'SerpApi request rejected'))
+throw Error()
+}
+reason='Unexpected response format'
 let data=await response.json()
+if(data.error)reason=/api key/i.test(data.error)?'API key error':/location/i.test(data.error)?'Location rejected':/limit|quota|credit/i.test(data.error)?'SerpApi quota error':'SerpApi returned a search error'
 if(!Array.isArray(data.jobs_results)&&!/hasn.t returned any results|no results/i.test(data.error||''))throw Error()
 for(let job of data.jobs_results||[]){
-const options=(job.apply_options||[]).filter(x=>/^https:\/\//i.test(x.link))
+const options=(Array.isArray(job?.apply_options)?job.apply_options:[]).filter(x=>/^https:\/\//i.test(x?.link))
 if(!options.length||!job.title||!job.company_name)continue
 let link=options[0]
 rows.push([job.title,job.company_name,job.location||place,link.link,'Google Jobs',place,link.title||'Application site'])
@@ -63,6 +73,7 @@ const token=data.serpapi_pagination?.next_page_token
 if(!token)break
 params.set('next_page_token',token)
 }
+reason='Unable to save Google Jobs results'
 db.exec('BEGIN IMMEDIATE')
 try{
 save('g:'+gl+':'+q,rows)
@@ -72,9 +83,10 @@ set('success',now());set('issue',null);set('failures',0)
 set('next',now()+(get('ready')?period:minute))
 db.exec('COMMIT')
 }catch(e){db.exec('ROLLBACK');throw e}
-}catch{
+}catch(error){
+if(error.name==='TimeoutError')reason='SerpApi timed out after 90 seconds'
 const n=(get('failures')||0)+1
-set('failures',n);set('issue','Search failed. Check the API key, quota and network.')
+set('failures',n);set('issue',reason)
 set('next',now()+Math.min(360,15*2**Math.min(n-1,5))*minute)
 if(n%2===0)set('cursor',((get('cursor')||0)+1)%tasks.length)
 }finally{scanning=false}
