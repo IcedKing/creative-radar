@@ -1,6 +1,6 @@
-# Creative Radar · free edition
+# Creative Radar 
 
-This personal dashboard uses GitHub Pages and standard GitHub Actions runners in a public repository. Use a free SerpApi account without paid upgrades. No Render, credit card, or local server is needed. Do not upload the older Render project.
+This personal dashboard uses GitHub Pages and standard GitHub Actions runners in a public repository.
 
 ## Publish once
 
