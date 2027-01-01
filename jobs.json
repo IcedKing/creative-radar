@@ -1,338 +1,8 @@
 {
  "batches": [
   {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/ogilvymena/jobs",
-   "at": 1798779128726,
-   "rows": "[[\"Art Director\",\"Ogilvy MENA\",\"Baghdad, Iraq\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4612033005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy MENA\",\"Doha, Qatar\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4729965005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy MENA\",\"Baghdad, Iraq\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4612041005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy MENA\",\"Beirut, Lebanon\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4602024005\",\"Greenhouse\"],[\"Social Media Intern\",\"Ogilvy MENA\",\"Beirut, Lebanon\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4591056005\",\"Greenhouse\"]]"
-  },
-  {
    "id": "e:https://boards-api.greenhouse.io/v1/boards/nascompany/jobs",
    "at": 1798779128726,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/careem/jobs",
-   "at": 1798779128727,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/rga/jobs",
-   "at": 1798779128727,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/webflow/jobs",
-   "at": 1798779128727,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/appen/jobs",
-   "at": 1798779128728,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/thefarmersdog/jobs",
-   "at": 1798779128728,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/interbrand/jobs",
-   "at": 1798779128728,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/alliedmaker/jobs",
-   "at": 1798779128728,
-   "rows": "[[\"Graphic Designer \",\"Allied Maker\",\"Glen Cove, New York\",\"https://job-boards.greenhouse.io/alliedmaker/jobs/4437962009\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/evolvevacationrental/jobs",
-   "at": 1798779128728,
-   "rows": "[[\"Creative Designer, Growth\",\"Evolve\",\"Remote - US\",\"https://job-boards.greenhouse.io/evolvevacationrental/jobs/8044994003\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/apparatus/jobs",
-   "at": 1798779128728,
-   "rows": "[[\"Art Director\",\"APPARATUS\",\"New York Studio\",\"https://job-boards.greenhouse.io/apparatus/jobs/5130839004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/tamara/jobs",
-   "at": 1798779128773,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/oliver/jobs",
-   "at": 1798779128774,
-   "rows": "[[\"Senior Art Director\",\"OLIVER\",\"Istanbul, Turkey \",\"https://job-boards.greenhouse.io/oliver/jobs/8184832\",\"Greenhouse\"],[\"Senior Social Media Manager\",\"OLIVER\",\"London, United Kingdom  \",\"https://job-boards.greenhouse.io/oliver/jobs/8421321\",\"Greenhouse\"],[\"Social Media Manager\",\"OLIVER\",\"Kingston, United Kingdom\",\"https://job-boards.greenhouse.io/oliver/jobs/8289179\",\"Greenhouse\"],[\"SOCIAL MEDIA MANAGER & CONTENT CREATOR (80%)\",\"OLIVER\",\"Hamburg, Germany\",\"https://job-boards.greenhouse.io/oliver/jobs/8494328\",\"Greenhouse\"],[\"Social Media Manager (Dutch speaking)\",\"OLIVER\",\"Amsterdam, Netherlands \",\"https://job-boards.greenhouse.io/oliver/jobs/8358597\",\"Greenhouse\"],[\"Social Media Manager (Maternity Leave Cover)\",\"OLIVER\",\"Warsaw, Poland  \",\"https://job-boards.greenhouse.io/oliver/jobs/8440956\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/boosta/jobs",
-   "at": 1798779128774,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/hillhousehome/jobs",
-   "at": 1798779128774,
-   "rows": "[[\"Art Director\",\"Hill House Home\",\"New York, New York, United States\",\"https://job-boards.greenhouse.io/hillhousehome/jobs/4733782006\",\"Greenhouse\"],[\"Social Media & Content Intern (Spring 2027)\",\"Hill House Home\",\"New York, New York, United States\",\"https://job-boards.greenhouse.io/hillhousehome/jobs/4729984006\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/hugeinc/jobs",
-   "at": 1798779128774,
-   "rows": "[[\"Creative Director\",\"HugeInc\",\"United States\",\"https://job-boards.greenhouse.io/hugeinc/jobs/8268882\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/jackmortonworldwide/jobs",
-   "at": 1798779128785,
-   "rows": "[[\"Executive Creative Director \",\"Jack Morton Worldwide\",\"Boston, Massachusetts, United States; Chicago, IL; Denver, Colorado, United States; New York, New York, United States; San Francisco, California, United States\",\"https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4562102009\",\"Greenhouse\"],[\"Senior Graphic Designer\",\"Jack Morton Worldwide\",\"Boston, Massachusetts, United States; Chicago, IL; Dayton, New Jersey, United States; New York, New York, United States\",\"https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4472654009\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
-   "at": 1798779128785,
-   "rows": "[[\"Art Director - Stories\",\"Mercury\",\"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\",\"https://job-boards.greenhouse.io/mercury/jobs/6236836004\",\"Greenhouse\"],[\"Group Creative Director - Brand Narrative\",\"Mercury\",\"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\",\"https://job-boards.greenhouse.io/mercury/jobs/6225753004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/forter/jobs",
-   "at": 1798779128786,
-   "rows": "[[\"Social Media Manager\",\"Forter\",\"United States - New York \",\"https://job-boards.greenhouse.io/forter/jobs/8961266002\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/prophet/jobs",
-   "at": 1798779128786,
-   "rows": "[[\"Director, Social Media\",\"Prophet\",\"Atlanta, Austin, Chicago\",\"https://job-boards.greenhouse.io/prophet/jobs/4759590005\",\"Greenhouse\"],[\"Senior Art Director\",\"Prophet\",\"New York, New York \",\"https://job-boards.greenhouse.io/prophet/jobs/4765221005\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/saylor/jobs",
-   "at": 1798779128786,
-   "rows": "[[\"Art Director (Freelance)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5398801008\",\"Greenhouse\"],[\"Graphic Designer (Freelance)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5398800008\",\"Greenhouse\"],[\"Social Graphic Designer (Contract)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5199121008\",\"Greenhouse\"],[\"Social Media Coordinator (Contract)\",\"Saylor Agency\",\"Los Angeles, CA\",\"https://job-boards.greenhouse.io/saylor/jobs/5445476008\",\"Greenhouse\"],[\"Social Media Manager (Contract)\",\"Saylor Agency\",\"New York, NY\",\"https://job-boards.greenhouse.io/saylor/jobs/5476113008\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/whalarinc/jobs",
-   "at": 1798779128786,
-   "rows": "[[\"Paid Social Media Manager\",\"Whalar Group\",\"New York, NY\",\"https://job-boards.greenhouse.io/whalarinc/jobs/6222399004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/landor/jobs",
-   "at": 1798779128792,
-   "rows": "[[\"Creative Director\",\"Landor\",\"Delhi\",\"https://job-boards.greenhouse.io/landor/jobs/8288545\",\"Greenhouse\"],[\"Creative Director, Consumer Branding\",\"Landor\",\"Hamburg\",\"https://job-boards.greenhouse.io/landor/jobs/8359538\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/duolingo/jobs",
-   "at": 1798779128793,
-   "rows": "[[\"Associate Creative Director\",\"Duolingo\",\"New York, NY\",\"https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002\",\"Greenhouse\"],[\"Creator & Social Marketing Manager\",\"Duolingo\",\"Remote - South Korea\",\"https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/zetaglobal/jobs",
-   "at": 1798779128794,
-   "rows": "[[\"Senior Art Director\",\"Zeta Global\",\"New York, NY\",\"https://job-boards.greenhouse.io/zetaglobal/jobs/6202678004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/amorepacificusinc/jobs",
-   "at": 1798779128794,
-   "rows": "[[\"Assistant Manager, Social Media Community Growth - Laneige\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4364007009\",\"Greenhouse\"],[\"Innisfree Social Media Intern \",\"AMOREPACIFIC US, INC\",\"New York\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4250136009\",\"Greenhouse\"],[\"Laneige Senior Social Media Manager\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4464618009\",\"Greenhouse\"],[\"LANEIGE Social Media Marketing Intern\",\"AMOREPACIFIC US, INC\",\"New York NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009\",\"Greenhouse\"],[\"Senior Graphic Designer - Laneige\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4458403009\",\"Greenhouse\"],[\"Social Media Specialist\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4463360009\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/theweathercompany/jobs",
-   "at": 1798779128794,
-   "rows": "[[\"Social Media & Community Coordinator\",\"The Weather Company\",\"New York, NY\",\"https://job-boards.greenhouse.io/theweathercompany/jobs/5313530007\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/moversshakers/jobs",
-   "at": 1798779128794,
-   "rows": "[[\"Director, Social Media (AWON - Entertainment)\",\"Movers+Shakers\",\"United States\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8209585003\",\"Greenhouse\"],[\"Freelance Art Director, B2B\",\"Movers+Shakers\",\"Los Angeles, CA or New York, NY \",\"https://job-boards.greenhouse.io/moversshakers/jobs/8017055003\",\"Greenhouse\"],[\"Senior Art Director \",\"Movers+Shakers\",\"Los Angeles, CA or New York, NY\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8195102003\",\"Greenhouse\"],[\"Senior Art Director - Future Opportunities\",\"Movers+Shakers\",\"New York, NY or Los Angeles, CA \",\"https://job-boards.greenhouse.io/moversshakers/jobs/8231354003\",\"Greenhouse\"],[\"Senior Social Media Manager - AWON\",\"Movers+Shakers\",\"United States\",\"https://job-boards.greenhouse.io/moversshakers/jobs/7985948003\",\"Greenhouse\"],[\"Senior Social Media Manager - AWON Beauty + Entertainment\",\"Movers+Shakers\",\"New York, NY\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8208682003\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/addepar1/jobs",
-   "at": 1798779128797,
-   "rows": "[[\"Creative Designer\",\"Addepar\",\"Remote, USA\",\"https://job-boards.greenhouse.io/addepar1/jobs/8959984002\",\"Greenhouse\"],[\"Social Media Manager\",\"Addepar\",\"New York, NY\",\"https://job-boards.greenhouse.io/addepar1/jobs/8959965002\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/sonymusicentertainment/jobs",
-   "at": 1798779128798,
-   "rows": "[[\"Assistant.e graphiste F/H / NB - stage\",\"Sony Music Global Job Board\",\"Europe, France, Paris\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972325002\",\"Greenhouse\"],[\"Graphic Designer - Southern Rose \",\"Sony Music Global Job Board\",\"United States, Tennessee, Nashville\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002\",\"Greenhouse\"],[\"Graphic Designer - Southern Rose \",\"Sony Music Global Job Board\",\"United States, California, Los Angeles\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/figma/jobs",
-   "at": 1798779128798,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/thenewyorktimes/jobs",
-   "at": 1798779128799,
-   "rows": "[[\"Art Director, Brand Identity\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766024005\",\"Greenhouse\"],[\"Associate Creative Director, Marketing, Wirecutter\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4763333005\",\"Greenhouse\"],[\"Creative Director, Shows\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4762604005\",\"Greenhouse\"],[\"Social Media Editor, NYT Cooking\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737829005\",\"Greenhouse\"],[\"Social Media Editor, Seoul, Weekends\",\"The New York Times\",\"Seoul, Korea\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4756367005\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs",
-   "at": 1798779128802,
-   "rows": "[[\"Account manager social media F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4749055005?gh_jid=4749055005\",\"Greenhouse\"],[\"Account Manager Social Media Junior (F/H)\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4741948005?gh_jid=4741948005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4748334005?gh_jid=4748334005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"Jakarta Selatan, Indonesia\",\"https://www.ogilvy.com/careers/4761665005?gh_jid=4761665005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"London, United Kingdom\",\"https://www.ogilvy.com/careers/4762165005?gh_jid=4762165005\",\"Greenhouse\"],[\"Creative Director\",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4757666005?gh_jid=4757666005\",\"Greenhouse\"],[\"Freelance Social Media Manager (Corporate & B2B Social and Influence)\",\"Ogilvy\",\"Perth, Australia\",\"https://www.ogilvy.com/careers/4745328005?gh_jid=4745328005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4752591005?gh_jid=4752591005\",\"Greenhouse\"],[\"Mid-level Art Director \",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4611158005?gh_jid=4611158005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"Toronto, Canada\",\"https://www.ogilvy.com/careers/4751655005?gh_jid=4751655005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"New York, New York\",\"https://www.ogilvy.com/careers/4662589005?gh_jid=4662589005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4617084005?gh_jid=4617084005\",\"Greenhouse\"],[\"Senior Art Director \",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4611161005?gh_jid=4611161005\",\"Greenhouse\"],[\"Stage - Assistant AI Art Director F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4762136005?gh_jid=4762136005\",\"Greenhouse\"],[\"Stage - Assistant Directeur Artistique F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4751792005?gh_jid=4751792005\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/reddit/jobs",
-   "at": 1798779128803,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/zapier",
-   "at": 1798779128803,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs",
-   "at": 1798779128805,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/robinhood/jobs",
-   "at": 1798779128807,
-   "rows": "[[\"Creative Director, Brand (Art)\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570\",\"Greenhouse\"],[\"Creative Director, Brand (Copy)\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575\",\"Greenhouse\"],[\"Creative Director, Performance Marketing\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003\",\"Greenhouse\"],[\"Principal Creative Director, Design Systems\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130\",\"Greenhouse\"],[\"Social Media Manager, Brand & Influencers\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/monks/jobs",
-   "at": 1798779128809,
-   "rows": "[[\"Associate Creative Director\",\"Monks\",\"Canada ; United States\",\"https://www.monks.com/careers/6220836004/job?gh_jid=6220836004\",\"Greenhouse\"],[\"Associate Creative Director\",\"Monks\",\"Canada ; United States\",\"https://www.monks.com/careers/6221138004/job?gh_jid=6221138004\",\"Greenhouse\"],[\"Associate Creative Director\",\"Monks\",\"Colombia \",\"https://www.monks.com/careers/6268160004/job?gh_jid=6268160004\",\"Greenhouse\"],[\"Associate Creative Director \",\"Monks\",\"Jakarta\",\"https://www.monks.com/careers/6280509004/job?gh_jid=6280509004\",\"Greenhouse\"],[\"Creative Designer\",\"Monks\",\"Colombia \",\"https://www.monks.com/careers/6288897004/job?gh_jid=6288897004\",\"Greenhouse\"],[\"Creative Designer\",\"Monks\",\"Bogotá, Bogotá, Colombia\",\"https://www.monks.com/careers/6276541004/job?gh_jid=6276541004\",\"Greenhouse\"],[\"Creative Director\",\"Monks\",\"San Francisco\",\"https://www.monks.com/careers/6265062004/job?gh_jid=6265062004\",\"Greenhouse\"],[\"Creative Director\",\"Monks\",\"Shanghai\",\"https://www.monks.com/careers/6239222004/job?gh_jid=6239222004\",\"Greenhouse\"],[\"Estágio em Social Media\",\"Monks\",\"Brasil \",\"https://www.monks.com/careers/6210073004/job?gh_jid=6210073004\",\"Greenhouse\"],[\"Freelance Creative Director \",\"Monks\",\"Australia \",\"https://www.monks.com/careers/6123906004/job?gh_jid=6123906004\",\"Greenhouse\"],[\"Future Position:  Associate Creative Director \",\"Monks\",\"United States\",\"https://www.monks.com/careers/5986683004/job?gh_jid=5986683004\",\"Greenhouse\"],[\"Future Position: Creative Director \",\"Monks\",\"United States\",\"https://www.monks.com/careers/5986671004/job?gh_jid=5986671004\",\"Greenhouse\"],[\"Paid Social Media (Banco de Talentos) \",\"Monks\",\"Buenos Aires\",\"https://www.monks.com/careers/5574659004/job?gh_jid=5574659004\",\"Greenhouse\"],[\"Senior Art Director\",\"Monks\",\"Dubai\",\"https://www.monks.com/careers/6227983004/job?gh_jid=6227983004\",\"Greenhouse\"],[\"Social Media Content Manager Freelancer\",\"Monks\",\"Brasil \",\"https://www.monks.com/careers/5984071004/job?gh_jid=5984071004\",\"Greenhouse\"],[\"Social Media Project Manager \",\"Monks\",\"Paris\",\"https://www.monks.com/careers/6294251004/job?gh_jid=6294251004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/dept/jobs",
-   "at": 1798779128810,
-   "rows": "[[\"Art Director (Brand Creative)\",\"DEPT®\",\"Budapest\",\"https://job-boards.greenhouse.io/dept/jobs/8249168\",\"Greenhouse\"],[\"Associate Creative Director, Copy \",\"DEPT®\",\"London\",\"https://job-boards.greenhouse.io/dept/jobs/7674350\",\"Greenhouse\"],[\"Creative Designers, Open Application\",\"DEPT®\",\"Toronto; Ontario\",\"https://job-boards.greenhouse.io/dept/jobs/6332902\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool)\",\"DEPT®\",\"Toronto; Canada, Vancouver; Canada\",\"https://job-boards.greenhouse.io/dept/jobs/8164352\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool)\",\"DEPT®\",\"London; United Kingdom\",\"https://job-boards.greenhouse.io/dept/jobs/8164393\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool) (div/f/m)\",\"DEPT®\",\"Berlin; Germany\",\"https://job-boards.greenhouse.io/dept/jobs/8164388\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/binance/jobs",
-   "at": 1798779128811,
-   "rows": "[[\"Graphic Designer Contractor - Gulf Binance\",\"Binance\",\"Thailand\",\"https://job-boards.eu.greenhouse.io/binance/jobs/5002539101\",\"Greenhouse\"],[\"Social Media Manager\",\"Binance\",\"Australia; Hong Kong; Malaysia; Singapore; United Arab Emirates\",\"https://job-boards.eu.greenhouse.io/binance/jobs/5004806101\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/morganmorganjobsapplynow/jobs",
-   "at": 1798779128813,
-   "rows": "[[\"Graphic Designer\",\"Morgan & Morgan, P.A.\",\"Brooklyn, New York, United States\",\"https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6285945004\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/roblox/jobs",
-   "at": 1798779128816,
-   "rows": "[[\"Creative Director\",\"Roblox\",\"San Mateo, CA, United States\",\"https://careers.roblox.com/jobs/8167425?gh_jid=8167425\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings?limit=100&q=art%20director",
-   "at": 1798779128856,
-   "rows": "[[\"Art Director (Global Brand & Visual Strategy)\",\"The Nielsen Company\",\"Mexico City, Mexico\",\"https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017166261\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/deliveroo/jobs",
-   "at": 1798779128865,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?limit=100&q=graphic%20designer",
-   "at": 1798779128867,
-   "rows": "[[\"Graphic Designer\",\"AccorHotel\",\"AlUla, Saudi Arabia\",\"https://jobs.smartrecruiters.com/AccorHotel/744000168687939\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs",
-   "at": 1798779128869,
-   "rows": "[[\"Alternance Chef de Projet Social Media & Influence F/H\",\"WPP Media\",\"Paris, France\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5515091008\",\"Greenhouse\"],[\"Associate Creative Director \",\"WPP Media\",\"Warsaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5454121008\",\"Greenhouse\"],[\"Associate, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5478995008\",\"Greenhouse\"],[\"GOC | Junior Paid Social Media Specialist\",\"WPP Media\",\"Krakow, Poland; Poznan, Poland; Warsaw, Poland; Wroclaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497702008\",\"Greenhouse\"],[\"GOC | Senior Paid Social Media Specialist\",\"WPP Media\",\"Krakow, Poland; Poznan, Poland; Warsaw, Poland; Wroclaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5211490008\",\"Greenhouse\"],[\"Manager, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497444008\",\"Greenhouse\"],[\"Senior Associate, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497446008\",\"Greenhouse\"],[\"Senior Social Media Manager (Mensch)\",\"WPP Media\",\"Cologne, Germany\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5472821008\",\"Greenhouse\"],[\"Werkstudent Social Media & Content Creation (Mensch)\",\"WPP Media\",\"Dusseldorf, Germany\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5491872008\",\"Greenhouse\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/linear",
-   "at": 1798779128874,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/replit",
-   "at": 1798779128878,
-   "rows": "[[\"Social Media Content Strategist - IG (Contract)\",\"replit\",\"Foster City, CA\",\"https://jobs.ashbyhq.com/replit/28a86e74-7c8e-48e5-971f-2aaac6a2e420/application\",\"Ashby\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/vanta",
-   "at": 1798779128880,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
-   "at": 1798779128887,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/elevenlabs",
-   "at": 1798779128894,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/PublicisGroupe/postings?limit=100&q=designer",
-   "at": 1798779128895,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/PublicisGroupe/postings?limit=100&q=art%20director",
-   "at": 1798779128899,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/perplexity",
-   "at": 1798779128902,
-   "rows": "[[\"Social Media Manager\",\"perplexity\",\"San Francisco\",\"https://jobs.ashbyhq.com/Perplexity/9740bc68-7297-4d69-ae54-3be81ae3745a/application\",\"Ashby\"],[\"Senior Art Director\",\"perplexity\",\"San Francisco\",\"https://jobs.ashbyhq.com/Perplexity/35eb74aa-63e6-485a-a1da-061d4004ab50/application\",\"Ashby\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/ramp",
-   "at": 1798779128916,
-   "rows": "[[\"Creative Director - Campaigns\",\"ramp\",\"New York, NY (HQ)\",\"https://jobs.ashbyhq.com/ramp/6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7/application\",\"Ashby\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/notion",
-   "at": 1798779128932,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/Exinity/postings?limit=100&q=art%20director",
-   "at": 1798779128937,
-   "rows": "[[\"Senior Art Director \",\"Exinity\",\"Kuala Lumpur, Malaysia\",\"https://jobs.smartrecruiters.com/Exinity/744000169361250\",\"SmartRecruiters\"],[\"Art Director\",\"Exinity\",\"Limassol, Cyprus\",\"https://jobs.smartrecruiters.com/Exinity/744000166937750\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://api.lever.co/v0/postings/theathletic?mode=json",
-   "at": 1798779128938,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/Rrdonnelley/postings?limit=100&q=art%20director",
-   "at": 1798779128939,
-   "rows": "[[\"Art Director\",\"RR Donnelley\",\"Atlanta, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000167040670\",\"SmartRecruiters\"],[\"Associate Creative Director\",\"RR Donnelley\",\"Atlanta, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000166495464\",\"SmartRecruiters\"],[\"Graphic Designer 2\",\"RR Donnelley\",\"Warrenville, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000165129949\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?limit=100&q=social%20media",
-   "at": 1798779128940,
-   "rows": "[[\"Graphic Designer\",\"AccorHotel\",\"AlUla, Saudi Arabia\",\"https://jobs.smartrecruiters.com/AccorHotel/744000168687939\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/Klick1/postings?limit=100&q=art%20director",
-   "at": 1798779128941,
-   "rows": "[[\"Associate Creative Director - Art \",\"Klick\",\"Philadelphia, United States\",\"https://jobs.smartrecruiters.com/Klick1/744000168611449\",\"SmartRecruiters\"],[\"Associate Creative Director, Art - Market Access\",\"Klick\",\"Philadelphia, United States\",\"https://jobs.smartrecruiters.com/Klick1/744000168543999\",\"SmartRecruiters\"],[\"Creative Director (Copy)\",\"Klick\",\"Singapore, Singapore\",\"https://jobs.smartrecruiters.com/Klick1/744000165750139\",\"SmartRecruiters\"],[\"Junior Art Director, Summer 2027\",\"Klick\",\"Toronto, Canada\",\"https://jobs.smartrecruiters.com/Klick1/744000164669269\",\"SmartRecruiters\"],[\"Creative Director (Art)\",\"Klick\",\"Singapore, Singapore\",\"https://jobs.smartrecruiters.com/Klick1/744000162125159\",\"SmartRecruiters\"],[\"Senior Art Director (Creative Team)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322295\",\"SmartRecruiters\"],[\"Creative Director (Art)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322939\",\"SmartRecruiters\"],[\"Associate Creative Director (Art)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322390\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://api.smartrecruiters.com/v1/companies/Equinox/postings?limit=100&q=art%20director",
-   "at": 1798779128948,
-   "rows": "[[\"Graphic Designer\",\"Equinox\",\"New York, United States\",\"https://jobs.smartrecruiters.com/Equinox/744000166083469\",\"SmartRecruiters\"],[\"Creative Director\",\"Equinox\",\"New York, United States\",\"https://jobs.smartrecruiters.com/Equinox/744000161882949\",\"SmartRecruiters\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/airwallex",
-   "at": 1798779128973,
-   "rows": "[[\"Senior Manager, Content & Social Marketing, CN\",\"airwallex\",\"CN - Shanghai\",\"https://jobs.ashbyhq.com/airwallex/adbcce3d-b8a6-451a-9137-f4d17493d04f/application\",\"Ashby\"]]"
-  },
-  {
-   "id": "e:https://api.ashbyhq.com/posting-api/job-board/openai",
-   "at": 1798779129112,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.lever.co/v0/postings/matchgroup?mode=json",
-   "at": 1798779129118,
-   "rows": "[[\"Social Marketing Intern\",\"matchgroup\",\"Los Angeles, California\",\"https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002/apply\",\"Lever\"],[\"Social Media Marketing Intern - EMEA\",\"matchgroup\",\"Dublin, Ireland\",\"https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a/apply\",\"Lever\"]]"
-  },
-  {
-   "id": "e:https://api.lever.co/v0/postings/zoox?mode=json",
-   "at": 1798779129250,
-   "rows": "[]"
-  },
-  {
-   "id": "e:https://api.lever.co/v0/postings/binance?mode=json",
-   "at": 1798779129316,
    "rows": "[]"
   },
   {
@@ -341,24 +11,359 @@
    "rows": "[[\"Graphic Design Lead (17 Month Contract Opportunity)\",\"Magnet Forensics\",\"Canada\",\"https://ca.linkedin.com/jobs/view/graphic-design-lead-17-month-contract-opportunity-at-magnet-forensics-4498806484?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"LinkedIn\"],[\"Motion and Graphic Designer\",\"Air Canada Vacations\",\"Canada\",\"https://ca.linkedin.com/jobs/view/motion-and-graphic-designer-at-air-canada-vacations-4504925095?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"LinkedIn\"],[\"Graphic Designer and Photographer, Brand Studio\",\"Bombardier\",\"Canada\",\"https://simplify.jobs/p/cd29b20a-ccb5-4c67-bd23-5750b5b4685e/Graphic-Designer-and-Photographer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Simplify\"],[\"Interactive/Motion Graphics Designer | $65k-$90k | Agency Background | Vancouver, BC (Remote-options)\",\"White Bay\",\"Canada\",\"https://app.loxo.co/job/MjQzNzktdGJsOWMyNjY4bWlicTkwYQ?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Loxo\"],[\"Junior Graphic Designer (Remote)\",\"Hired\",\"Canada\",\"https://www.jobs.ca/hired/jobs/junior-graphic-designer-remote-remote-canada-united-states-f1719d0ce105?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Jobs.ca\"],[\"Graphic Designer – Performance Creative (Contract)\",\"Clever Digital Marketing Inc.\",\"Canada\",\"https://www.eluta.ca/spl/graphic-designer-%E2%80%93-performance-creative-contract-c6e5926bf0a0982c150007e2e063f68d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Eluta.ca\"],[\"Graphic Designer & Print Production Specialist (6 month contract)\",\"Marketing Impact Limited\",\"Canada\",\"https://bebee.com/ca/jobs/graphic-designer-print-production-specialist-6-month-contract-marketing-impact-limited--techmap_ca_decisivedividendmil_66?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"BeBee\"],[\"Senior Brand & Editorial Designer\",\"Wildcard Creation LTD.\",\"Canada\",\"https://www.jobleads.com/ca/job/senior-brand-editorial-designer--canada--e1c9bf19f1d0b3a00c47a7f2dab9b04e1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"JobLeads\"],[\"Fashion Graphic Designer & Digital Content Creator\",\"Patty Shapiro\",\"Canada\",\"https://ca.jooble.org/jdp/-2825915078658594916?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Jooble\"],[\"Video Editor and Graphic Designer Virtual Assistant\",\"Jobgether (on behalf of a partner company)\",\"Canada\",\"https://ca.jobrapido.com/jobpreview/7201668414157357056?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"Canada\",\"Jobrapido.com\"]]"
   },
   {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/ogilvymena/jobs",
+   "at": 1798809308598,
+   "rows": "[[\"Art Director\",\"Ogilvy MENA\",\"Baghdad, Iraq\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4612033005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy MENA\",\"Doha, Qatar\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4729965005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy MENA\",\"Baghdad, Iraq\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4612041005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy MENA\",\"Beirut, Lebanon\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4602024005\",\"Greenhouse\"],[\"Social Media Intern\",\"Ogilvy MENA\",\"Beirut, Lebanon\",\"https://job-boards.greenhouse.io/ogilvymena/jobs/4591056005\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/tamara/jobs",
+   "at": 1798809308607,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/rga/jobs",
+   "at": 1798809308613,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/hugeinc/jobs",
+   "at": 1798809308613,
+   "rows": "[[\"Creative Director\",\"HugeInc\",\"United States\",\"https://job-boards.greenhouse.io/hugeinc/jobs/8268882\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/landor/jobs",
+   "at": 1798809308615,
+   "rows": "[[\"Creative Director\",\"Landor\",\"Delhi\",\"https://job-boards.greenhouse.io/landor/jobs/8288545\",\"Greenhouse\"],[\"Creative Director, Consumer Branding\",\"Landor\",\"Hamburg\",\"https://job-boards.greenhouse.io/landor/jobs/8359538\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/careem/jobs",
+   "at": 1798809308616,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/addepar1/jobs",
+   "at": 1798809308619,
+   "rows": "[[\"Creative Designer\",\"Addepar\",\"Remote, USA\",\"https://job-boards.greenhouse.io/addepar1/jobs/8959984002\",\"Greenhouse\"],[\"Social Media Manager\",\"Addepar\",\"New York, NY\",\"https://job-boards.greenhouse.io/addepar1/jobs/8959965002\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/sonymusicentertainment/jobs",
+   "at": 1798809308629,
+   "rows": "[[\"Assistant.e graphiste F/H / NB - stage\",\"Sony Music Global Job Board\",\"Europe, France, Paris\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972325002\",\"Greenhouse\"],[\"Graphic Designer - Southern Rose \",\"Sony Music Global Job Board\",\"United States, Tennessee, Nashville\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8969596002\",\"Greenhouse\"],[\"Graphic Designer - Southern Rose \",\"Sony Music Global Job Board\",\"United States, California, Los Angeles\",\"https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972689002\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs",
+   "at": 1798809308632,
+   "rows": "[[\"Account manager social media F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4749055005?gh_jid=4749055005\",\"Greenhouse\"],[\"Account Manager Social Media Junior (F/H)\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4741948005?gh_jid=4741948005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4748334005?gh_jid=4748334005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"Jakarta Selatan, Indonesia\",\"https://www.ogilvy.com/careers/4761665005?gh_jid=4761665005\",\"Greenhouse\"],[\"Art Director\",\"Ogilvy\",\"London, United Kingdom\",\"https://www.ogilvy.com/careers/4762165005?gh_jid=4762165005\",\"Greenhouse\"],[\"Creative Director\",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4757666005?gh_jid=4757666005\",\"Greenhouse\"],[\"Freelance Social Media Manager (Corporate & B2B Social and Influence)\",\"Ogilvy\",\"Perth, Australia\",\"https://www.ogilvy.com/careers/4745328005?gh_jid=4745328005\",\"Greenhouse\"],[\"Graphic Designer\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4752591005?gh_jid=4752591005\",\"Greenhouse\"],[\"Mid-level Art Director \",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4611158005?gh_jid=4611158005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"Toronto, Canada\",\"https://www.ogilvy.com/careers/4751655005?gh_jid=4751655005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"New York, New York\",\"https://www.ogilvy.com/careers/4662589005?gh_jid=4662589005\",\"Greenhouse\"],[\"Senior Art Director\",\"Ogilvy\",\"Makati City,Philippines\",\"https://www.ogilvy.com/careers/4617084005?gh_jid=4617084005\",\"Greenhouse\"],[\"Senior Art Director \",\"Ogilvy\",\"Johannesburg, South Africa\",\"https://www.ogilvy.com/careers/4611161005?gh_jid=4611161005\",\"Greenhouse\"],[\"Stage - Assistant AI Art Director F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4762136005?gh_jid=4762136005\",\"Greenhouse\"],[\"Stage - Assistant Directeur Artistique F/H\",\"Ogilvy\",\"Paris, France\",\"https://www.ogilvy.com/careers/4751792005?gh_jid=4751792005\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs",
+   "at": 1798809308637,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/binance/jobs",
+   "at": 1798809308639,
+   "rows": "[[\"Graphic Designer Contractor - Gulf Binance\",\"Binance\",\"Thailand\",\"https://job-boards.eu.greenhouse.io/binance/jobs/5002539101\",\"Greenhouse\"],[\"Social Media Manager\",\"Binance\",\"Australia; Hong Kong; Malaysia; Singapore; United Arab Emirates\",\"https://job-boards.eu.greenhouse.io/binance/jobs/5004806101\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/monks/jobs",
+   "at": 1798809308649,
+   "rows": "[[\"Associate Creative Director\",\"Monks\",\"Canada ; United States\",\"https://www.monks.com/careers/6220836004/job?gh_jid=6220836004\",\"Greenhouse\"],[\"Associate Creative Director\",\"Monks\",\"Canada ; United States\",\"https://www.monks.com/careers/6221138004/job?gh_jid=6221138004\",\"Greenhouse\"],[\"Associate Creative Director\",\"Monks\",\"Colombia \",\"https://www.monks.com/careers/6268160004/job?gh_jid=6268160004\",\"Greenhouse\"],[\"Associate Creative Director \",\"Monks\",\"Jakarta\",\"https://www.monks.com/careers/6280509004/job?gh_jid=6280509004\",\"Greenhouse\"],[\"Creative Designer\",\"Monks\",\"Colombia \",\"https://www.monks.com/careers/6288897004/job?gh_jid=6288897004\",\"Greenhouse\"],[\"Creative Designer\",\"Monks\",\"Bogotá, Bogotá, Colombia\",\"https://www.monks.com/careers/6276541004/job?gh_jid=6276541004\",\"Greenhouse\"],[\"Creative Director\",\"Monks\",\"San Francisco\",\"https://www.monks.com/careers/6265062004/job?gh_jid=6265062004\",\"Greenhouse\"],[\"Creative Director\",\"Monks\",\"Shanghai\",\"https://www.monks.com/careers/6239222004/job?gh_jid=6239222004\",\"Greenhouse\"],[\"Estágio em Social Media\",\"Monks\",\"Brasil \",\"https://www.monks.com/careers/6210073004/job?gh_jid=6210073004\",\"Greenhouse\"],[\"Freelance Creative Director \",\"Monks\",\"Australia \",\"https://www.monks.com/careers/6123906004/job?gh_jid=6123906004\",\"Greenhouse\"],[\"Future Position:  Associate Creative Director \",\"Monks\",\"United States\",\"https://www.monks.com/careers/5986683004/job?gh_jid=5986683004\",\"Greenhouse\"],[\"Future Position: Creative Director \",\"Monks\",\"United States\",\"https://www.monks.com/careers/5986671004/job?gh_jid=5986671004\",\"Greenhouse\"],[\"Paid Social Media (Banco de Talentos) \",\"Monks\",\"Buenos Aires\",\"https://www.monks.com/careers/5574659004/job?gh_jid=5574659004\",\"Greenhouse\"],[\"Senior Art Director\",\"Monks\",\"Dubai\",\"https://www.monks.com/careers/6227983004/job?gh_jid=6227983004\",\"Greenhouse\"],[\"Social Media Content Manager Freelancer\",\"Monks\",\"Brasil \",\"https://www.monks.com/careers/5984071004/job?gh_jid=5984071004\",\"Greenhouse\"],[\"Social Media Project Manager \",\"Monks\",\"Paris\",\"https://www.monks.com/careers/6294251004/job?gh_jid=6294251004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/dept/jobs",
+   "at": 1798809308651,
+   "rows": "[[\"Art Director (Brand Creative)\",\"DEPT®\",\"Budapest\",\"https://job-boards.greenhouse.io/dept/jobs/8249168\",\"Greenhouse\"],[\"Associate Creative Director, Copy \",\"DEPT®\",\"London\",\"https://job-boards.greenhouse.io/dept/jobs/7674350\",\"Greenhouse\"],[\"Creative Designers, Open Application\",\"DEPT®\",\"Toronto; Ontario\",\"https://job-boards.greenhouse.io/dept/jobs/6332902\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool)\",\"DEPT®\",\"Toronto; Canada, Vancouver; Canada\",\"https://job-boards.greenhouse.io/dept/jobs/8164352\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool)\",\"DEPT®\",\"London; United Kingdom\",\"https://job-boards.greenhouse.io/dept/jobs/8164393\",\"Greenhouse\"],[\"Social Media Roles (Talent Pool) (div/f/m)\",\"DEPT®\",\"Berlin; Germany\",\"https://job-boards.greenhouse.io/dept/jobs/8164388\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/webflow/jobs",
+   "at": 1798809308657,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/oliver/jobs",
+   "at": 1798809308657,
+   "rows": "[[\"Senior Art Director\",\"OLIVER\",\"Istanbul, Turkey \",\"https://job-boards.greenhouse.io/oliver/jobs/8184832\",\"Greenhouse\"],[\"Senior Social Media Manager\",\"OLIVER\",\"London, United Kingdom  \",\"https://job-boards.greenhouse.io/oliver/jobs/8421321\",\"Greenhouse\"],[\"Social Media Manager\",\"OLIVER\",\"Kingston, United Kingdom\",\"https://job-boards.greenhouse.io/oliver/jobs/8289179\",\"Greenhouse\"],[\"SOCIAL MEDIA MANAGER & CONTENT CREATOR (80%)\",\"OLIVER\",\"Hamburg, Germany\",\"https://job-boards.greenhouse.io/oliver/jobs/8494328\",\"Greenhouse\"],[\"Social Media Manager (Dutch speaking)\",\"OLIVER\",\"Amsterdam, Netherlands \",\"https://job-boards.greenhouse.io/oliver/jobs/8358597\",\"Greenhouse\"],[\"Social Media Manager (Maternity Leave Cover)\",\"OLIVER\",\"Warsaw, Poland  \",\"https://job-boards.greenhouse.io/oliver/jobs/8440956\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/duolingo/jobs",
+   "at": 1798809308660,
+   "rows": "[[\"Associate Creative Director\",\"Duolingo\",\"New York, NY\",\"https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002\",\"Greenhouse\"],[\"Creator & Social Marketing Manager\",\"Duolingo\",\"Remote - South Korea\",\"https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/boosta/jobs",
+   "at": 1798809308663,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/figma/jobs",
+   "at": 1798809308664,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/reddit/jobs",
+   "at": 1798809308666,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/deliveroo/jobs",
+   "at": 1798809308672,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs",
+   "at": 1798809308676,
+   "rows": "[[\"Alternance Chef de Projet Social Media & Influence F/H\",\"WPP Media\",\"Paris, France\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5515091008\",\"Greenhouse\"],[\"Associate Creative Director \",\"WPP Media\",\"Warsaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5454121008\",\"Greenhouse\"],[\"Associate, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5478995008\",\"Greenhouse\"],[\"GOC | Junior Paid Social Media Specialist\",\"WPP Media\",\"Krakow, Poland; Poznan, Poland; Warsaw, Poland; Wroclaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497702008\",\"Greenhouse\"],[\"GOC | Senior Paid Social Media Specialist\",\"WPP Media\",\"Krakow, Poland; Poznan, Poland; Warsaw, Poland; Wroclaw, Poland\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5211490008\",\"Greenhouse\"],[\"Manager, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497444008\",\"Greenhouse\"],[\"Senior Associate, Social Media, Egypt\",\"WPP Media\",\"Cairo, Egypt\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5497446008\",\"Greenhouse\"],[\"Senior Social Media Manager (Mensch)\",\"WPP Media\",\"Cologne, Germany\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5472821008\",\"Greenhouse\"],[\"Werkstudent Social Media & Content Creation (Mensch)\",\"WPP Media\",\"Dusseldorf, Germany\",\"https://job-boards.greenhouse.io/wppmedia/jobs/5491872008\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/appen/jobs",
+   "at": 1798809308695,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
+   "at": 1798809308704,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/alliedmaker/jobs",
+   "at": 1798809308705,
+   "rows": "[[\"Graphic Designer \",\"Allied Maker\",\"Glen Cove, New York\",\"https://job-boards.greenhouse.io/alliedmaker/jobs/4437962009\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/roblox/jobs",
+   "at": 1798809308714,
+   "rows": "[[\"Creative Director\",\"Roblox\",\"San Mateo, CA, United States\",\"https://careers.roblox.com/jobs/8167425?gh_jid=8167425\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/interbrand/jobs",
+   "at": 1798809308723,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/thefarmersdog/jobs",
+   "at": 1798809308723,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/jackmortonworldwide/jobs",
+   "at": 1798809308732,
+   "rows": "[[\"Executive Creative Director \",\"Jack Morton Worldwide\",\"Boston, Massachusetts, United States; Chicago, IL; Denver, Colorado, United States; New York, New York, United States; San Francisco, California, United States\",\"https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4562102009\",\"Greenhouse\"],[\"Senior Graphic Designer\",\"Jack Morton Worldwide\",\"Boston, Massachusetts, United States; Chicago, IL; Dayton, New Jersey, United States; New York, New York, United States\",\"https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4472654009\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/evolvevacationrental/jobs",
+   "at": 1798809308733,
+   "rows": "[[\"Creative Designer, Growth\",\"Evolve\",\"Remote - US\",\"https://job-boards.greenhouse.io/evolvevacationrental/jobs/8044994003\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
+   "at": 1798809308742,
+   "rows": "[[\"Art Director - Stories\",\"Mercury\",\"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\",\"https://job-boards.greenhouse.io/mercury/jobs/6236836004\",\"Greenhouse\"],[\"Group Creative Director - Brand Narrative\",\"Mercury\",\"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\",\"https://job-boards.greenhouse.io/mercury/jobs/6225753004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/hillhousehome/jobs",
+   "at": 1798809308742,
+   "rows": "[[\"Art Director\",\"Hill House Home\",\"New York, New York, United States\",\"https://job-boards.greenhouse.io/hillhousehome/jobs/4733782006\",\"Greenhouse\"],[\"Social Media & Content Intern (Spring 2027)\",\"Hill House Home\",\"New York, New York, United States\",\"https://job-boards.greenhouse.io/hillhousehome/jobs/4729984006\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/morganmorganjobsapplynow/jobs",
+   "at": 1798809308746,
+   "rows": "[[\"Graphic Designer\",\"Morgan & Morgan, P.A.\",\"Brooklyn, New York, United States\",\"https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6285945004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/apparatus/jobs",
+   "at": 1798809308752,
+   "rows": "[[\"Art Director\",\"APPARATUS\",\"New York Studio\",\"https://job-boards.greenhouse.io/apparatus/jobs/5130839004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/zetaglobal/jobs",
+   "at": 1798809308753,
+   "rows": "[[\"Senior Art Director\",\"Zeta Global\",\"New York, NY\",\"https://job-boards.greenhouse.io/zetaglobal/jobs/6202678004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/prophet/jobs",
+   "at": 1798809308761,
+   "rows": "[[\"Director, Social Media\",\"Prophet\",\"Atlanta, Austin, Chicago\",\"https://job-boards.greenhouse.io/prophet/jobs/4759590005\",\"Greenhouse\"],[\"Senior Art Director\",\"Prophet\",\"New York, New York \",\"https://job-boards.greenhouse.io/prophet/jobs/4765221005\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/forter/jobs",
+   "at": 1798809308763,
+   "rows": "[[\"Social Media Manager\",\"Forter\",\"United States - New York \",\"https://job-boards.greenhouse.io/forter/jobs/8961266002\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/moversshakers/jobs",
+   "at": 1798809308770,
+   "rows": "[[\"Director, Social Media (AWON - Entertainment)\",\"Movers+Shakers\",\"United States\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8209585003\",\"Greenhouse\"],[\"Freelance Art Director, B2B\",\"Movers+Shakers\",\"Los Angeles, CA or New York, NY \",\"https://job-boards.greenhouse.io/moversshakers/jobs/8017055003\",\"Greenhouse\"],[\"Senior Art Director \",\"Movers+Shakers\",\"Los Angeles, CA or New York, NY\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8195102003\",\"Greenhouse\"],[\"Senior Art Director - Future Opportunities\",\"Movers+Shakers\",\"New York, NY or Los Angeles, CA \",\"https://job-boards.greenhouse.io/moversshakers/jobs/8231354003\",\"Greenhouse\"],[\"Senior Social Media Manager - AWON\",\"Movers+Shakers\",\"United States\",\"https://job-boards.greenhouse.io/moversshakers/jobs/7985948003\",\"Greenhouse\"],[\"Senior Social Media Manager - AWON Beauty + Entertainment\",\"Movers+Shakers\",\"New York, NY\",\"https://job-boards.greenhouse.io/moversshakers/jobs/8208682003\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/thenewyorktimes/jobs",
+   "at": 1798809308773,
+   "rows": "[[\"Art Director, Brand Identity\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766024005\",\"Greenhouse\"],[\"Associate Creative Director, Marketing, Wirecutter\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4763333005\",\"Greenhouse\"],[\"Creative Director, Shows\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4762604005\",\"Greenhouse\"],[\"Social Media Editor, NYT Cooking\",\"The New York Times\",\"New York, NY\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737829005\",\"Greenhouse\"],[\"Social Media Editor, Seoul, Weekends\",\"The New York Times\",\"Seoul, Korea\",\"https://job-boards.greenhouse.io/thenewyorktimes/jobs/4756367005\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/whalarinc/jobs",
+   "at": 1798809308773,
+   "rows": "[[\"Paid Social Media Manager\",\"Whalar Group\",\"New York, NY\",\"https://job-boards.greenhouse.io/whalarinc/jobs/6222399004\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/theweathercompany/jobs",
+   "at": 1798809308773,
+   "rows": "[[\"Social Media & Community Coordinator\",\"The Weather Company\",\"New York, NY\",\"https://job-boards.greenhouse.io/theweathercompany/jobs/5313530007\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/amorepacificusinc/jobs",
+   "at": 1798809308774,
+   "rows": "[[\"Assistant Manager, Social Media Community Growth - Laneige\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4364007009\",\"Greenhouse\"],[\"Innisfree Social Media Intern \",\"AMOREPACIFIC US, INC\",\"New York\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4250136009\",\"Greenhouse\"],[\"Laneige Senior Social Media Manager\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4464618009\",\"Greenhouse\"],[\"LANEIGE Social Media Marketing Intern\",\"AMOREPACIFIC US, INC\",\"New York NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009\",\"Greenhouse\"],[\"Senior Graphic Designer - Laneige\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4458403009\",\"Greenhouse\"],[\"Social Media Specialist\",\"AMOREPACIFIC US, INC\",\"New York, NY\",\"https://job-boards.greenhouse.io/amorepacificusinc/jobs/4463360009\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/saylor/jobs",
+   "at": 1798809308774,
+   "rows": "[[\"Art Director (Freelance)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5398801008\",\"Greenhouse\"],[\"Graphic Designer (Freelance)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5398800008\",\"Greenhouse\"],[\"Social Graphic Designer (Contract)\",\"Saylor Agency\",\"Los Angeles (Hybrid)\",\"https://job-boards.greenhouse.io/saylor/jobs/5199121008\",\"Greenhouse\"],[\"Social Media Coordinator (Contract)\",\"Saylor Agency\",\"Los Angeles, CA\",\"https://job-boards.greenhouse.io/saylor/jobs/5445476008\",\"Greenhouse\"],[\"Social Media Manager (Contract)\",\"Saylor Agency\",\"New York, NY\",\"https://job-boards.greenhouse.io/saylor/jobs/5476113008\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://boards-api.greenhouse.io/v1/boards/robinhood/jobs",
+   "at": 1798809308787,
+   "rows": "[[\"Creative Director, Brand (Art)\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570\",\"Greenhouse\"],[\"Creative Director, Brand (Copy)\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575\",\"Greenhouse\"],[\"Creative Director, Performance Marketing\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003\",\"Greenhouse\"],[\"Principal Creative Director, Design Systems\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130\",\"Greenhouse\"],[\"Social Media Manager, Brand & Influencers\",\"Robinhood\",\"Menlo Park, CA; New York, NY\",\"https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366\",\"Greenhouse\"]]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/TheNielsenCompany/postings?limit=100&q=art%20director",
+   "at": 1798809308923,
+   "rows": "[[\"Art Director (Global Brand & Visual Strategy)\",\"The Nielsen Company\",\"Mexico City, Mexico\",\"https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017166261\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/zapier",
+   "at": 1798809308950,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/PublicisGroupe/postings?limit=100&q=designer",
+   "at": 1798809308957,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/PublicisGroupe/postings?limit=100&q=art%20director",
+   "at": 1798809308959,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/linear",
+   "at": 1798809308971,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/replit",
+   "at": 1798809308985,
+   "rows": "[[\"Social Media Content Strategist - IG (Contract)\",\"replit\",\"Foster City, CA\",\"https://jobs.ashbyhq.com/replit/28a86e74-7c8e-48e5-971f-2aaac6a2e420/application\",\"Ashby\"]]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/Klick1/postings?limit=100&q=art%20director",
+   "at": 1798809308986,
+   "rows": "[[\"Associate Creative Director - Art \",\"Klick\",\"Philadelphia, United States\",\"https://jobs.smartrecruiters.com/Klick1/744000168611449\",\"SmartRecruiters\"],[\"Associate Creative Director, Art - Market Access\",\"Klick\",\"Philadelphia, United States\",\"https://jobs.smartrecruiters.com/Klick1/744000168543999\",\"SmartRecruiters\"],[\"Creative Director (Copy)\",\"Klick\",\"Singapore, Singapore\",\"https://jobs.smartrecruiters.com/Klick1/744000165750139\",\"SmartRecruiters\"],[\"Junior Art Director, Summer 2027\",\"Klick\",\"Toronto, Canada\",\"https://jobs.smartrecruiters.com/Klick1/744000164669269\",\"SmartRecruiters\"],[\"Creative Director (Art)\",\"Klick\",\"Singapore, Singapore\",\"https://jobs.smartrecruiters.com/Klick1/744000162125159\",\"SmartRecruiters\"],[\"Senior Art Director (Creative Team)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322295\",\"SmartRecruiters\"],[\"Creative Director (Art)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322939\",\"SmartRecruiters\"],[\"Associate Creative Director (Art)\",\"Klick\",\"London, United Kingdom\",\"https://jobs.smartrecruiters.com/Klick1/744000155322390\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/vanta",
+   "at": 1798809308989,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/Exinity/postings?limit=100&q=art%20director",
+   "at": 1798809308995,
+   "rows": "[[\"Senior Art Director \",\"Exinity\",\"Kuala Lumpur, Malaysia\",\"https://jobs.smartrecruiters.com/Exinity/744000169361250\",\"SmartRecruiters\"],[\"Art Director\",\"Exinity\",\"Limassol, Cyprus\",\"https://jobs.smartrecruiters.com/Exinity/744000166937750\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/elevenlabs",
+   "at": 1798809309008,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/Equinox/postings?limit=100&q=art%20director",
+   "at": 1798809309016,
+   "rows": "[[\"Graphic Designer\",\"Equinox\",\"New York, United States\",\"https://jobs.smartrecruiters.com/Equinox/744000166083469\",\"SmartRecruiters\"],[\"Creative Director\",\"Equinox\",\"New York, United States\",\"https://jobs.smartrecruiters.com/Equinox/744000161882949\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/Rrdonnelley/postings?limit=100&q=art%20director",
+   "at": 1798809309016,
+   "rows": "[[\"Art Director\",\"RR Donnelley\",\"Atlanta, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000167040670\",\"SmartRecruiters\"],[\"Associate Creative Director\",\"RR Donnelley\",\"Atlanta, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000166495464\",\"SmartRecruiters\"],[\"Graphic Designer 2\",\"RR Donnelley\",\"Warrenville, United States\",\"https://jobs.smartrecruiters.com/Rrdonnelley/744000165129949\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?limit=100&q=graphic%20designer",
+   "at": 1798809309021,
+   "rows": "[[\"Graphic Designer\",\"AccorHotel\",\"AlUla, Saudi Arabia\",\"https://jobs.smartrecruiters.com/AccorHotel/744000168687939\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?limit=100&q=social%20media",
+   "at": 1798809309024,
+   "rows": "[[\"Graphic Designer\",\"AccorHotel\",\"AlUla, Saudi Arabia\",\"https://jobs.smartrecruiters.com/AccorHotel/744000168687939\",\"SmartRecruiters\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/perplexity",
+   "at": 1798809309042,
+   "rows": "[[\"Social Media Manager\",\"perplexity\",\"San Francisco\",\"https://jobs.ashbyhq.com/Perplexity/9740bc68-7297-4d69-ae54-3be81ae3745a/application\",\"Ashby\"],[\"Senior Art Director\",\"perplexity\",\"San Francisco\",\"https://jobs.ashbyhq.com/Perplexity/35eb74aa-63e6-485a-a1da-061d4004ab50/application\",\"Ashby\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/notion",
+   "at": 1798809309080,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/ramp",
+   "at": 1798809309138,
+   "rows": "[[\"Creative Director - Campaigns\",\"ramp\",\"New York, NY (HQ)\",\"https://jobs.ashbyhq.com/ramp/6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7/application\",\"Ashby\"]]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/airwallex",
+   "at": 1798809309182,
+   "rows": "[[\"Senior Manager, Content & Social Marketing, CN\",\"airwallex\",\"CN - Shanghai\",\"https://jobs.ashbyhq.com/airwallex/adbcce3d-b8a6-451a-9137-f4d17493d04f/application\",\"Ashby\"]]"
+  },
+  {
+   "id": "e:https://api.lever.co/v0/postings/binance?mode=json",
+   "at": 1798809309185,
+   "rows": "[]"
+  },
+  {
    "id": "e:https://api.lever.co/v0/postings/spotify?mode=json",
-   "at": 1798779130137,
+   "at": 1798809309188,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.ashbyhq.com/posting-api/job-board/openai",
+   "at": 1798809309262,
    "rows": "[]"
   },
   {
    "id": "e:https://api.lever.co/v0/postings/wealthsimple?mode=json",
-   "at": 1798779130891,
+   "at": 1798809309283,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.lever.co/v0/postings/matchgroup?mode=json",
+   "at": 1798809309458,
+   "rows": "[[\"Social Marketing Intern\",\"matchgroup\",\"Los Angeles, California\",\"https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002/apply\",\"Lever\"],[\"Social Media Marketing Intern - EMEA\",\"matchgroup\",\"Dublin, Ireland\",\"https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a/apply\",\"Lever\"]]"
+  },
+  {
+   "id": "g:fr:Graphic Designer",
+   "at": 1798809309928,
+   "rows": "[[\"Graphic designer\",\"Media Fast\",\"Émeringes\",\"https://fr.linkedin.com/jobs/view/graphic-designer-at-media-fast-4460297246?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"LinkedIn\"],[\"Graphic Designer\",\"La banque postale\",\"Paris\",\"https://fr.indeed.com/viewjob?jk=30f692d4226bff35&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Indeed\"],[\"Graphiste/Designer - CDD F/H\",\"EY\",\"Paris\",\"https://fr.linkedin.com/jobs/view/graphiste-designer-cdd-f-h-at-ey-4487658631?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"LinkedIn\"],[\"Designer graphique & IA générative sénior (H/F)\",\"Monsieur TSHIRT\",\"Lormont\",\"https://www.welcometothejungle.com/fr/companies/monsieur-tshirt/jobs/graphiste-textile-print_bordeaux_MT_Orldmlq?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Welcome To The Jungle\"],[\"Graphic Designer & Digital Content Manager\",\"Retailconseil\",\"Paris\",\"https://www.mission-freelances.fr/missions/graphic-designer-digital-content-manager-paris-1063c028/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Mission Freelances\"],[\"BALENCIAGA - Studio Graphic Designer (F/M)\",\"Kering\",\"Paris\",\"https://www.kering.com/en/talent/job-offers/europe/balenciaga-studio-graphic-designer-fm/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Kering\"],[\"Graphiste Senior F/H\",\"Deloitte\",\"France\",\"https://fr.linkedin.com/jobs/view/graphiste-senior-f-h-at-deloitte-4487937098?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"LinkedIn\"],[\"Graphic designer (remote)\",\"IXO\",\"France\",\"https://fr.jooble.org/rjdp/-6529020049025025652?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Jooble\"],[\"Stage Graphic Designer – mars 2027 – 6 mois\",\"Pernod Ricard\",\"Paris\",\"https://ixdf.org/jobs/stage-graphic-designer-mars-2027-6-mois-paris?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"IxDF\"],[\"INTERNSHIP 5.5 MONTHS GRAPHIC DESIGNER H/F\",\"Lagardère\",\"Paris\",\"https://careers.lagarderenews.com/jobs/8258162-internship-5-5-months-graphic-designer-h-f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic\",\"Google Jobs\",\"France\",\"Lagardère News & Lagardère Radio\"]]"
+  },
+  {
+   "id": "e:https://api.lever.co/v0/postings/zoox?mode=json",
+   "at": 1798809310334,
+   "rows": "[]"
+  },
+  {
+   "id": "e:https://api.lever.co/v0/postings/theathletic?mode=json",
+   "at": 1798809310932,
    "rows": "[]"
   }
  ],
  "meta": [
   {
    "k": "cursor",
-   "v": "2"
+   "v": "3"
   },
   {
    "k": "success",
-   "v": "1798779129429"
+   "v": "1798809309928"
   },
   {
    "k": "issue",
@@ -370,15 +375,15 @@
   },
   {
    "k": "next",
-   "v": "1798779189429"
+   "v": "1798809369928"
   },
   {
    "k": "employer",
-   "v": "{\"ok\":69,\"total\":83,\"attempt\":1798779130891,\"success\":1798779130891}"
+   "v": "{\"ok\":68,\"total\":83,\"attempt\":1798809310932,\"success\":1798809310932}"
   },
   {
    "k": "employerDue",
-   "v": "1798779730891"
+   "v": "1798809910932"
   }
  ],
  "requests": [
@@ -390,6 +395,9 @@
   },
   {
    "at": 1798779128254
+  },
+  {
+   "at": 1798809308435
   }
  ]
 }
